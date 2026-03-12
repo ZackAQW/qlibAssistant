@@ -1,0 +1,1 @@
+import{_ as a,o as t,c as i,ae as s}from"./chunks/framework.Bs0ChzWn.js";const p=JSON.parse('{"title":"qlib csi300 score","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),r={name:"index.md"};function o(c,e,l,n,_,d){return t(),i("div",null,[...e[0]||(e[0]=[s("",4)])])}const f=a(r,[["render",o]]);export{p as __pageData,f as default};
